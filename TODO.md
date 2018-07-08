@@ -1,4 +1,4 @@
-## Roadmap
+## Features
 
 * ICP relay
   * P2P connection management for relays across source and desitnation chains.
@@ -17,7 +17,7 @@
   * Rollback token manipulation due to slashing fork chain.
 * ICP asset exchange contract (Decentralized exchange)
 
-## New features
+## Enhanced features
 
 * MySQL database plugin and block explorer, which supply more query conditions and related multi-dimensional results.
 
