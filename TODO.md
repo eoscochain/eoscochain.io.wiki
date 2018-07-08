@@ -21,7 +21,7 @@
 
 * MySQL database plugin and block explorer, which supply more query conditions and related multi-dimensional results.
 
-## Issues
+## Solve issues
 
 * RAM consumption computation: https://github.com/EOSIO/eos/issues/4532
 * Buy RAM or delegate CPU/NET to oneself: https://github.com/EOSIO/eos/issues/4297
